@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>4ª Tarefa</title>
+    <title>5ª Tarefa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
@@ -11,31 +11,50 @@
     <div class="container mt-5">
         <div class="row justify-content-center">
             <div class="col-12 col-md-3"> 
-                <form>
+                <form class="needs-validation" novalidate>
+                    
                     <div class="mb-3">
                         <label for="email" class="form-label">Email</label>
-                        <input type="email" class="form-control" id="email">
+                        <input type="email" class="form-control" id="email" required>
+                        <div class="invalid-feedback">
+                            Por favor, coloque um enderrço de email válido.
+                        </div>
+                        <div class="valid-feedback">
+                            Email válido!
+                        </div>
                     </div>
 
                     <div class="mb-3">
                         <label for="assunto" class="form-label">Assunto</label>
-                        <input type="text" class="form-control" id="assunto">
+                        <input type="text" class="form-control" id="assunto" required>
+                        <div class="invalid-feedback">
+                            O assunto é obrigatório.
+                        </div>
+                        <div class="valid-feedback">
+                            Perfeito!
+                        </div>
                     </div>
 
                     <div class="mb-3">
                         <label for="mensagem" class="form-label">Mensagem</label>
-                        <textarea class="form-control" id="mensagem" rows="3"></textarea>
+                        <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                        <div class="invalid-feedback">
+                            Por favor, escreva uma mensagem.
+                        </div>
+                        <div class="valid-feedback">
+                            tudo ok!
+                        </div>
                     </div>
 
                     <div class="d-flex justify-content-between mt-4">
                         <button type="submit" class="btn btn-primary">Enviar</button>
-                        <button type="button" class="btn btn-secondary" >Cancelar</button>
+                        <button type="button" class="btn btn-secondary">Cancelar</button>
                     </div>
                 </form>
             </div>
         </div>
     </div>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
